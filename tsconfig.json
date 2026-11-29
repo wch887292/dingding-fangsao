@@ -1,0 +1,8 @@
+{
+  // 由 `pnpm dev` / `pnpm build` / postinstall 的 nuxt prepare 生成 .nuxt/tsconfig.json
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": false
+  }
+}
